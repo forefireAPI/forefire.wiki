@@ -10,7 +10,7 @@
 - Used CMAKE and CTEST to autotests
 
 ### 3. Sharing Forefire output
-- The current `geojson` DumpMode needs reprojection to be easilly shared. Reprojection is made in python but maybe could be integrated into cpp code?
+- The current `geojson` DumpMode needs reprojection to be easilly shared. Reprojection is made in python but could be integrated into cpp code
 
 ### 4. Docs
-- Add a page on "How to use my custom Data"
+- Add page "How to use my custom Data"
