@@ -1,10 +1,9 @@
 # Running an example
 ForeFire takes 3 input files to run:
 1. fuels
-   * static, can be the same in any location
+   * defines classes of fuels and their parameters
 2. landscape
-* * specific to region of interest
-* * data on elevation, wind and fuel
+   * data on elevation, wind and fuel in the region of interest
 3. ForeFire file
- *simulation commands and parameters
+   * simulation commands and parameters
 
