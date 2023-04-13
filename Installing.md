@@ -14,10 +14,12 @@ Run the install script:
 
 ### Manual install (Ubuntu and Debian distributions)
 Run the following commands:
-`apt-get update`
-`apt install build-essential -y`
-`apt install libnetcdf-dev libnetcdf-cxx-legacy-dev -y`
-`apt install cmake -y`
+```
+apt-get update
+apt install build-essential -y
+apt install libnetcdf-dev libnetcdf-cxx-legacy-dev -y
+apt install cmake -y
+```
 
 To install:
 * The C++ compiler
