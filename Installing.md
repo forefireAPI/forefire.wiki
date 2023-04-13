@@ -3,14 +3,20 @@
 _ForeFire is currently only available in Linux._
 
 First, clone the repository locally:
-`https://github.com/forefireAPI/firefront`
+```
+https://github.com/forefireAPI/firefront
+```
 
 Go to the repository directory:
-`cd firefront`
+```
+cd firefront
+```
 
 ### Quick install and build (Ubuntu and Debian distributions)
 Run the install script:
-`sh install-forefire.sh`
+```
+sh install-forefire.sh
+```
 
 ### Manual install (Ubuntu and Debian distributions)
 Run the following commands:
