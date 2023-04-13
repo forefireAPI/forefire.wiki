@@ -4,7 +4,7 @@ _ForeFire is currently only available in Linux._
 
 First, clone the repository locally:
 ```
-https://github.com/forefireAPI/firefront
+git clone https://github.com/forefireAPI/firefront
 ```
 
 Go to the repository directory:
