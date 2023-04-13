@@ -20,4 +20,6 @@ cd firefront/examples/aullene/
 
 ../../bin/forefire -i aullene.ff
 ```
-The simulation result will be outputed in JSON format
+The `-i` flag is used to include the ForeFire file, here aullene.ff
+
+The simulation result will be outputed in JSON format.
