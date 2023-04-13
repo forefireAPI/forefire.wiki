@@ -57,7 +57,7 @@ make
 #### Scons
 More information on building with Scons is available [here](https://github.com/forefireAPI/firefront/blob/master/doc/buildSystems/readme.MD).
 
-#### Making ForeFire executable from everywhere
+### Making ForeFire executable from everywhere
 To make the program [executable from eveywhere](https://unix.stackexchange.com/questions/3809/how-can-i-make-a-program-executable-from-everywhere) (during the session) Add the bin folder to path
 ```
 export PATH=$PATH:`pwd`/bin
