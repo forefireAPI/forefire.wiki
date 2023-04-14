@@ -61,6 +61,6 @@ The GeoJSON of geometry type Polygon will be saved in the `/examples/aullene` fo
 
 ## Demo simulator
 
-You can also use the GUI in the [demo simulator](http://forefire.univ-corse.fr/sim/dev/).
+You can also use the GUI in the no-code [demo simulator](http://forefire.univ-corse.fr/sim/dev/).
 
 ![demo simulator example](https://raw.githubusercontent.com/forefireAPI/firefront/master/doc/images/sim-forefire.jpg)
