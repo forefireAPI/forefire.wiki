@@ -58,3 +58,9 @@ python coord_to_ff.py --lat 41.6 --lon 9.1
 ```
 
 The GeoJSON of geometry type Polygon will be saved in the `/examples/aullene` folder
+
+## Demo simulator
+
+You can also use the GUI in the [demo simulator](http://forefire.univ-corse.fr/sim/dev/).
+
+![demo simulator example](https://raw.githubusercontent.com/forefireAPI/firefront/master/doc/images/sim-forefire.jpg)
