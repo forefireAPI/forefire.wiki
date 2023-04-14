@@ -19,6 +19,8 @@ cd firefront/examples/aullene/
 ```
 The `-i` flag is used to include the ForeFire file, here aullene.ff
 
+## Output in GeoJSON format
+
 By default, the simulation will output results in JSON format. If you prefer GeoJSON format, you can edit the `aullene.ff` file and change `dumpMode=json` to `dumpMode=geojson`. Then run the simulation again.
 
 In this case, the simulation output will be in a JSON file with GeoJSON structure, with local projection. To convert this output to a standard GeoJSON (with EPSG 4326), you can use the `ff2geojson.py` script:
