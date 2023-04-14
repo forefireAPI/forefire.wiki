@@ -30,6 +30,6 @@ python py3_tools/forefirepy/ff2geojson.py examples/aullene/1-2009-07-24T15-01-00
 ```
 This will generate a standard GeoJSON file that can be used for data visualization or processing. Here is the example simulation visualized in [geojson.io](https://geojson.io/).
 
-
+![simulation in Aullène, Corsica](https://raw.githubusercontent.com/forefireAPI/firefront/master/doc/images/aullene.JPG)
 
 We hope this example helps you get started with ForeFire. 
