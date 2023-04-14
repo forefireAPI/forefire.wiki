@@ -28,6 +28,8 @@ In this case, the simulation output will be in a JSON file with GeoJSON structur
 cd firefront
 python py3_tools/forefirepy/ff2geojson.py examples/aullene/1-2009-07-24T15-01-00Z.json
 ```
-This will generate a standard GeoJSON file that can be used for data visualization or processing.
+This will generate a standard GeoJSON file that can be used for data visualization or processing. Here is the example simulation visualized in [geojson.io](https://geojson.io/).
+
+
 
 We hope this example helps you get started with ForeFire. 
