@@ -4,7 +4,7 @@ ForeFire takes 3 input files to run:
 3. **ForeFire**: This file contains the simulation commands and parameters.
 
 # Running an example
-
+## Default example
 To help you get started with ForeFire, we've included an example for the region of Aullène in Corsica, France. The example includes the following files:
 - `fuels.ff`: The fuel parameters file.
 - `landscape.nc`: The NetCDF landscape file.
@@ -19,7 +19,7 @@ cd firefront/examples/aullene/
 ```
 The `-i` flag is used to include the ForeFire file, here aullene.ff
 
-## Output in GeoJSON format
+### Output in GeoJSON format
 
 By default, the simulation will output results in JSON format. If you prefer GeoJSON format, you can edit the `aullene.ff` file and change `dumpMode=json` to `dumpMode=geojson`. Then run the simulation again.
 
@@ -32,4 +32,27 @@ This will generate a standard GeoJSON file that can be used for data visualizati
 
 ![simulation in Aullène, Corsica](https://raw.githubusercontent.com/forefireAPI/firefront/master/doc/images/aullene.JPG)
 
-We hope this example helps you get started with ForeFire. 
+We hope this example helps you get started with ForeFire.
+
+## Chosen location in example area
+
+Running the above example starts the fire in a default location in Aullène region. You can also run another simulation in this region in a chosen location, using `coord_to_ff.py`.
+
+First, install requirements:
+```
+cd py3_tools
+pip install -r requirements.txt
+```
+
+If you don't pass any arguments, it will run the simulation in a default location:
+
+```
+python coord_to_ff.py
+```
+
+For running in a chosen location, the script accepts latitude and longitude in epsg:4326 projection as inputs. It reprojects the coordinates into epsg:32632 projection, used in aullene's landscape.
+```
+python coord_to_ff.py --lat 41.6 --lon 9.1
+```
+
+The GeoJSON of geometry type Polygon will be saved in the `/examples/aullene` folder
