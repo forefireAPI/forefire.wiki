@@ -17,7 +17,9 @@ cd firefront/examples/aullene/
 
 ../../bin/forefire -i aullene.ff
 ```
-The `-i` flag is used to include the ForeFire file, here aullene.ff. To get a sense of how the simulation works before diving into the details of parameterization, you can examine the `aullene.ff` file.
+The `-i` flag is used to include the ForeFire file, here aullene.ff.
+
+To get a sense of how the simulation works before diving into the details of parameterization, you can examine the `aullene.ff` file. If you wish, you can try to edit the file and see how it affects the resulting simulation.
 
 ### Output in GeoJSON format
 
