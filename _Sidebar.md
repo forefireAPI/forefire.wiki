@@ -1,7 +1,7 @@
-# My menu
-* [Home][Home]
-* [Installing][Installing]
-* [Usage][Usage]
+# User guide
+1. [Home][Home]
+2. [Installing][Installing]
+3. [Usage][Usage]
 
 [Home]: https://github.com/forefireAPI/firefront/wiki
 [Installing]: https://github.com/forefireAPI/firefront/wiki/Installing
