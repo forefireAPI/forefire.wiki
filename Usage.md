@@ -1,19 +1,16 @@
 ForeFire takes 3 input files to run:
-1. **fuels**
-   * defines classes of fuels and their parameters
-2. **landscape (NetCDF)**
-   * data on elevation, wind and fuel in the region of interest
-3. **ForeFire file**
-   * simulation commands and parameters
+1. **Fuels**: This file defines the classes of fuels and their associated parameters.
+2. **Landscape (NetCDF)**: This file contains data on elevation, wind, and fuel in the region of interest.
+3. **ForeFire**: This file contains the simulation commands and parameters.
 
 # Running an example
-## Default JSON output
-An example for the region of aullene in Southern France is provided. The example contains 3 files
-- fuels.ff
-- landscape.nc
-- aullene.ff
 
-Run the example with
+To help you get started with ForeFire, we've included an example for the region of Aullène in Corsica, France. The example includes the following files:
+- `fuels.ff`: The fuel parameters file.
+- `landscape.nc`: The NetCDF landscape file.
+- `aullene.ff`: The ForeFire file containing simulation commands and parameters.
+
+Run the example with:
 
 ```
 cd firefront/examples/aullene/
@@ -22,15 +19,13 @@ cd firefront/examples/aullene/
 ```
 The `-i` flag is used to include the ForeFire file, here aullene.ff
 
-The simulation result will be outputed in JSON format.
+By default, the simulation will output results in JSON format. If you prefer GeoJSON format, you can edit the `aullene.ff` file and change `dumpMode=json` to `dumpMode=geojson`. Then run the simulation again.
 
-## GeoJSON output
-
-For data visualization or processing, GeoJSON may be preferred.
-To do that, edit aullene.ff and replace dumpMode=json to dumpMode=geojson. Run the simulation. The simulation output will be in a JSON file with GeoJSON structure, with local projection.
-
-Finally, the `ff2geojson.py` script can be used to convert the output file (passed as an argument) to a standard GeoJSON (with EPSG 4326):
+In this case, the simulation output will be in a JSON file with GeoJSON structure, with local projection. To convert this output to a standard GeoJSON (with EPSG 4326), you can use the `ff2geojson.py` script:
 ```
 cd firefront
 python py3_tools/forefirepy/ff2geojson.py examples/aullene/1-2009-07-24T15-01-00Z.json
 ```
+This will generate a standard GeoJSON file that can be used for data visualization or processing.
+
+We hope this example helps you get started with ForeFire. 
