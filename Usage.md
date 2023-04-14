@@ -34,9 +34,9 @@ This will generate a standard GeoJSON file that can be used for data visualizati
 
 We hope this example helps you get started with ForeFire.
 
-## Chosen location in example area
+## Running with Python
 
-Running the above example starts the fire in a default location in Aullène region. You can also run another simulation in this region in a chosen location, using `coord_to_ff.py`.
+You can also run simulations in the example region using `coord_to_ff.py`.
 
 First, install requirements:
 ```
