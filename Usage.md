@@ -29,7 +29,7 @@ The simulation result will be outputed in JSON format.
 For data visualization or processing, GeoJSON may be preferred.
 To do that, edit aullene.ff and replace dumpMode=json to dumpMode=geojson. Run the simulation. The simulation output will be in a JSON file with GeoJSON structure, with local projection.
 
-Finally, the `ff2geojson.py` script can be used to convert the output file to a standard GeoJSON (with EPSG 4326):
+Finally, the `ff2geojson.py` script can be used to convert the output file (passed as an argument) to a standard GeoJSON (with EPSG 4326):
 ```
 cd firefront
 python py3_tools/forefirepy/ff2geojson.py examples/aullene/1-2009-07-24T15-01-00Z.json
